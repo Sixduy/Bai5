@@ -1,0 +1,17 @@
+@model webbansach.Models.Book
+@{
+    ViewBag.Title = "Chi tiết sách";
+}
+<div class="row">
+    <div class="col-md-4">
+        <img src="@Model.Image" alt="@Model.Title" style="width:100%;max-width:300px;object-fit:cover;" />
+    </div>
+    <div class="col-md-8">
+        <h2>@Model.Title</h2>
+        <p><b>Tác giả:</b> @Model.Author</p>
+        <p><b>Thể loại:</b> @Model.Category?.CategoryName</p>
+        <p><b>Mô tả:</b> @Model.Description</p>
+        <p><b>Giá bán:</b> <span style="color:red;font-size:1.5em">@Model.Price.ToString("N0") VND</span></p>
+        <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+    </div>
+</div>

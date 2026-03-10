@@ -1,0 +1,41 @@
+@model IEnumerable<webbansach.Models.Book>
+@{
+    ViewBag.Title = "Danh sách sách";
+    var categories = ViewBag.Categories as List<webbansach.Models.Category>;
+}
+<div class="row">
+    <div class="col-md-3">
+        <h4>Chủ đề</h4>
+        <ul>
+            @foreach (var cat in categories)
+            {
+                <li>
+                    <a href="@Url.Action("Index", new { categoryId = cat.CategoryId })">@cat.CategoryName (@Model.Count(b => b.CategoryId == cat.CategoryId))</a>
+                </li>
+            }
+        </ul>
+    </div>
+    <div class="col-md-9">
+        <h2>Thêm mới</h2>
+        <a href="@Url.Action("Create")" class="btn btn-success">Thêm sách</a>
+        <hr />
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4">
+                    <div class="card mb-3">
+                        <img src="@item.Image" class="card-img-top" style="height:200px;object-fit:cover;" />
+                        <div class="card-body">
+                            <h5 class="card-title">@item.Title</h5>
+                            <p class="card-text">Tác giả: @item.Author</p>
+                            <p class="card-text">Thể loại: @item.Category?.CategoryName</p>
+                            <a href="@Url.Action("Details", new { id = item.Id })" class="btn btn-primary">Chi tiết</a>
+                            <a href="@Url.Action("Edit", new { id = item.Id })" class="btn btn-warning">Sửa</a>
+                            <a href="@Url.Action("Delete", new { id = item.Id })" class="btn btn-danger">Xóa</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

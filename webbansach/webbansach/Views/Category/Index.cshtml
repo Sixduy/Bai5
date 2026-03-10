@@ -1,0 +1,28 @@
+@model IEnumerable<webbansach.Models.Category>
+@{
+    ViewBag.Title = "Danh sách chủ đề";
+}
+<h2>Chủ đề</h2>
+<a href="@Url.Action("Create")" class="btn btn-success mb-2">Thêm chủ đề</a>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Tên chủ đề</th>
+            <th>Số lượng sách</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.CategoryName</td>
+                <td>@(item.Books?.Count ?? 0)</td>
+                <td>
+                    <a href="@Url.Action("Edit", new { id = item.CategoryId })" class="btn btn-warning btn-sm">Sửa</a>
+                    <a href="@Url.Action("Delete", new { id = item.CategoryId })" class="btn btn-danger btn-sm">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

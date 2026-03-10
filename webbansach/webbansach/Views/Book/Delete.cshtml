@@ -1,0 +1,15 @@
+@model webbansach.Models.Book
+@{
+    ViewBag.Title = "Xóa sách";
+}
+<h2>Bạn có chắc muốn xóa sách này?</h2>
+<div>
+    <h4>@Model.Title</h4>
+    <p>Tác giả: @Model.Author</p>
+    <p>Thể loại: @Model.Category?.CategoryName</p>
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Xóa</button>
+        <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+    </form>
+</div>

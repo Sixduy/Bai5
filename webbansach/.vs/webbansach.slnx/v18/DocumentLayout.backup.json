@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Bai5\\webbansach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|e:\\bai5\\webbansach\\webbansach\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|solutionrelative:webbansach\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|e:\\bai5\\webbansach\\webbansach\\migrations\\20260310162814_bansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|solutionrelative:webbansach\\migrations\\20260310162814_bansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|e:\\bai5\\webbansach\\webbansach\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|solutionrelative:webbansach\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|e:\\bai5\\webbansach\\webbansach\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|solutionrelative:webbansach\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|e:\\bai5\\webbansach\\webbansach\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|solutionrelative:webbansach\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|e:\\bai5\\webbansach\\webbansach\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6776D70F-AB0D-A556-DB38-8CCF35AE27C6}|webbansach\\webbansach.csproj|solutionrelative:webbansach\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAkVAAAAAAAAAAAAwBIVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-10T17:52:32.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\Bai5\\webbansach\\webbansach\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "webbansach\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\Bai5\\webbansach\\webbansach\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "webbansach\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:01:47.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "E:\\Bai5\\webbansach\\webbansach\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "webbansach\\Controllers\\BookController.cs",
+              "ToolTip": "E:\\Bai5\\webbansach\\webbansach\\Controllers\\BookController.cs",
+              "RelativeToolTip": "webbansach\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAowFYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:37:21.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Bai5\\webbansach\\webbansach\\Views\\Book\\Delete.cshtml",
+              "RelativeDocumentMoniker": "webbansach\\Views\\Book\\Delete.cshtml",
+              "ToolTip": "E:\\Bai5\\webbansach\\webbansach\\Views\\Book\\Delete.cshtml",
+              "RelativeToolTip": "webbansach\\Views\\Book\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:37:14.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260310162814_bansach.cs",
+              "DocumentMoniker": "E:\\Bai5\\webbansach\\webbansach\\Migrations\\20260310162814_bansach.cs",
+              "RelativeDocumentMoniker": "webbansach\\Migrations\\20260310162814_bansach.cs",
+              "ToolTip": "E:\\Bai5\\webbansach\\webbansach\\Migrations\\20260310162814_bansach.cs",
+              "RelativeToolTip": "webbansach\\Migrations\\20260310162814_bansach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:28:14.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\Bai5\\webbansach\\webbansach\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "webbansach\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\Bai5\\webbansach\\webbansach\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "webbansach\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:15:04.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\Bai5\\webbansach\\webbansach\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "webbansach\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\Bai5\\webbansach\\webbansach\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "webbansach\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:15:03.304Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
